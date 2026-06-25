@@ -6,7 +6,7 @@ Dashboard interattiva per il monitoraggio ambientale urbano e degli impianti spo
 
 ## 🌐 Dashboard interattiva
 
-👉 [Visualizza la dashboard](dashboard_v2.html)
+👉 [Visualizza la dashboard](https://sportbusinesslabconsultancy.github.io/Dashboard-Interattiva-Python/dashboard_v2.html)
 
 ---
 
